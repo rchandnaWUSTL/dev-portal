@@ -1,5 +1,5 @@
-import { NextResponse } from "next/server";
-import { type NextFetchEvent, type NextRequest, userAgent } from "next/server";
+import { NextResponse } from 'next/server'
+import { type NextFetchEvent, type NextRequest, userAgent } from 'next/server'
 import redirects from 'data/_redirects.generated.json'
 import variantRewrites from '.generated/tutorial-variant-map.json'
 import setGeoCookie from '@hashicorp/platform-edge-utils/lib/set-geo-cookie'
@@ -7,7 +7,7 @@ import { HOSTNAME_MAP } from 'constants/hostname-map'
 import { getVariantParam } from 'views/tutorial-view/utils/variants'
 import {
 	computePosthogBootstrapData,
-	setBootstrapCookieOnResponse
+	setBootstrapCookieOnResponse,
 } from 'lib/posthog'
 
 function determineProductSlug(req: NextRequest): string {
